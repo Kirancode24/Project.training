@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+# never commit private keys
+id_*
+NetGuard
+*.pem
